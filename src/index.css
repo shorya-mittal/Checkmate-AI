@@ -1,0 +1,126 @@
+/* Reset and Base Typography for Checkmate AI - Samsung One UI 9 Inspired Dark AMOLED */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Dark AMOLED Palette */
+  --bg-app: #06080F;
+  --bg-sidebar: #0B0F1A;
+  --bg-card: #121826;
+  --bg-secondary: #192133;
+  --bg-elevated: #1F2940;
+  --bg-input: #0D1320;
+  --bg-popover: #161E2F;
+  --bg-hover: rgba(148, 163, 184, 0.08);
+
+  /* Brand & AI Accents (Balanced Samsung Blue + Subtle Cyan/Violet) */
+  --color-primary: #3E8BFF;
+  --color-primary-hover: #2B78F0;
+  --color-primary-soft: rgba(62, 139, 255, 0.14);
+  --color-primary-light: rgba(62, 139, 255, 0.14);
+  --color-primary-border: rgba(62, 139, 255, 0.32);
+
+  --color-ai-cyan: #22D3EE;
+  --color-ai-violet: #A78BFA;
+  --color-ai-soft: rgba(56, 189, 248, 0.12);
+
+  /* Typography Hierarchy */
+  --text-main: #F5F7FC;
+  --text-secondary: #A9B5CC;
+  --text-muted: #7685A0;
+  --text-dim: #52617C;
+
+  /* Subtle Low-Contrast Borders */
+  --border-color: rgba(148, 163, 184, 0.13);
+  --border-subtle: rgba(148, 163, 184, 0.08);
+  --border-card: rgba(148, 163, 184, 0.12);
+  --border-focus: rgba(62, 139, 255, 0.55);
+
+  /* State Accents */
+  --color-emerald-bg: rgba(16, 185, 129, 0.14);
+  --color-emerald-text: #34D399;
+  --color-emerald-border: rgba(16, 185, 129, 0.28);
+
+  --color-amber-bg: rgba(245, 158, 11, 0.13);
+  --color-amber-text: #FBBF24;
+  --color-amber-border: rgba(245, 158, 11, 0.28);
+
+  --color-rose-bg: rgba(239, 68, 68, 0.13);
+  --color-rose-text: #F87171;
+  --color-rose-border: rgba(239, 68, 68, 0.28);
+
+  --color-sky-bg: rgba(56, 189, 248, 0.13);
+  --color-sky-text: #38BDF8;
+  --color-sky-border: rgba(56, 189, 248, 0.28);
+
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Soft Ambient Elevation (Low Heavy Shadow) */
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.28);
+  --shadow-card: 0 4px 18px rgba(0, 0, 0, 0.24);
+  --shadow-hover: 0 10px 26px rgba(0, 0, 0, 0.36);
+  --shadow-dropdown: 0 18px 40px rgba(0, 0, 0, 0.55);
+  --shadow-modal: 0 28px 64px rgba(0, 0, 0, 0.68);
+
+  /* Bubbly One UI Radii */
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 26px;
+  --radius-2xl: 28px;
+  --radius-full: 9999px;
+
+  /* Fluid Motion Curves */
+  --ease-oneui: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --sidebar-width: 272px;
+  --header-height: 70px;
+
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  color-scheme: dark;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-app);
+}
+
+/* Custom Dark AMOLED Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.22);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.38);
+}
+
+/* Global utility classes */
+.hidden { display: none !important; }
+.truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cursor-pointer { cursor: pointer; }
